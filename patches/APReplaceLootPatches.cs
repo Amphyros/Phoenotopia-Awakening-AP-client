@@ -88,7 +88,7 @@ internal sealed class APReplaceLootPatches
             CreateItemDef( // 217
                 "Anuri Pearlstone Necklace",
                 FindSpriteIdByName("anuriPearlstoneNecklace"),
-                "A necklace of small amber spheres boasting more technology than its simple appearance would suggest. Small glyphs at every sphere's core glows brighter the closer it approaches an Anuri door receptacle.",
+                "A necklace of small amber spheres boasting more technology than its simple appearance would suggest. Small glyphs at every sphere's core glow brighter the closer it approaches an Anuri door receptacle.",
                 "FREE;NO_DISCARD"
             ),
             CreateItemDef( // 218

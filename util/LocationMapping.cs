@@ -4152,18 +4152,18 @@ public class LocationMapping
                     "id=%ItemId%;collected_GIS=FILE_MARK_SI,OXY_DAEA_4,true;ql=SI_FALSE,OXY_DAEA_4",
             },
         },
-        // ["p1_ex_forest_03"] = new List<Check>
-        // {
-        //     new Check // TODO: needs custom level
-        //     {
-        //         ArchipelagoId = 7676428,
-        //         ObjectIds = ["301"],
-        //         IsKeyItem = true,
-        //         GISIdentifier = "PERRO_3",
-        //         OverrideType =
-        //             "id=%ItemId%;collected_GIS=FILE_MARK_SI,PERRO_3,true;ql=AP_SETTING_TRUE,PERRO&SI_FALSE,PERRO_3",
-        //     },
-        // },
+        ["p1_ex_forest_03"] = new List<Check>
+        {
+            new Check
+            {
+                ArchipelagoId = 7676428,
+                ObjectIds = ["1-get_perro"],
+                IsKeyItem = true,
+                GISIdentifier = "PERRO_3",
+                OverrideType =
+                    "FILE_MARK_SI,PERRO_3,true|recycle,perro_real|AT_scale,perro_at,vec3(0.1/0.1/1),duration$0.25|DELAY,0.26|recycle,perro_at|recycle,perro_aonc",
+            },
+        },
         ["p1_ex_ouroboros_05a"] = new List<Check>
         {
             new Check

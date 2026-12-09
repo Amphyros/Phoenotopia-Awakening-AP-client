@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" tiledversion="1.1.5" orientation="orthogonal" renderorder="right-down" width="64" height="32" tilewidth="16" tileheight="16" infinite="0" nextobjectid="140">
+ <tileset firstgid="1" name="tiles" tilewidth="16" tileheight="16" tilecount="16384" columns="128">
+  <image source="../../Textures/tiles.PNG" width="2048" height="2048"/>
+ </tileset>
+ <layer name="back" width="64" height="32">
+  <data encoding="base64" compression="zlib">
+   eJzt08ENgzAMhWEfmy2yQpiAURjFx3SLjNJRGKW2nCIEUk9tg6r/kyyiOER5CogAAAAAAAAA+JZURO5F1J46+iy/1HNLLZLrJLON19Fn+oR39+l5bT57v/q6SdQqW7V9/uMePvZ3r+yQy+9Ve4b26ttc2/qR/VFjPHuv5zztYePFar3yf7LPlaxukc+z6LYm+p651ciUbe2SPJt/A71Oe8S8/tN/AgAAxnkC4IxKKQ==
+  </data>
+ </layer>
+ <layer name="back" width="64" height="32">
+  <data encoding="base64" compression="zlib">
+   eJztk1FugkAQhkefyi28grh4F+sLRxn7RG/BqUjQF4/SfxZohw3IQqwl6XzJBIPMMt/PLpFhGIZhGIZhGIZhGIaxlJMjend/PcVrgCfDl/W9Gu5X1M3Ny2JorTVnCT+GJ9fhzBlmRp2zfhZL1ort9+99cVbwY3gyfFnfr+F9Rd2yfhZL1ort9++dkZWQ7Ik+9/7Kkw8PAD+GJ9fhzEfMjDof+1ksWSu23793RlbiXYh/Sozf5XTHd17c5QU/hifDl8Nnq/Yb6CweMbZW2B/OoJnKSvfCm4q08UcOpV6z2xeqbyf/t3lJbtw+X1Zueu9UkftxbK2uX+bQMyTBdxvKuucsHm0v3DlBvaU+C9Ze3b7YHHz9vDPoKRaemynGzoLMMTRD0tROrpJV6Fx0zqr/N+Z+Fo/OVQzbA+UfjkrlnBdNZpS0+37txJyrIeBOF9QG+2CLujifRS7X5064TuB6/2/OhmHM4wvBiLKp
+  </data>
+ </layer>
+ <layer name="back" width="64" height="32">
+  <data encoding="base64" compression="zlib">
+   eJzt0EEKgCAUhGHd1DU8gtCFPIrlRTpqo2WLNkEoBf0fDCXp8MwYAAAAAAAAAAD+x3oTlLs9cVGSL+89ZnjU32IunQ+zL8+zo/6T2q/vcdB6VK5739BqLrvfPeQOZVVcOjrzutsFPsJOJiru7TkAAO1t6Toc9Q==
+  </data>
+ </layer>
+ <layer name="back" width="64" height="32">
+  <data encoding="base64" compression="zlib">
+   eJztVEGSwyAM4wUJpC/pvtAv6GZ/vIbioHhgtk3T7UWa0RgIGFmmDYEgCIIgCIIgCIIgCIIgCIIgHkO6Fkrmcm3zPF7aWOqeUNdtr3xa/7PINdyU38pV+aO8fGk9So15HJbGbb3GPA91n+hZ0RyiueTmPEsuomfm57Pa8a5B3uB6JL16J9U/K+M9SlLGFoPGsN4pNs7fYF5ihPWp+ScX8LLjaeHIu2X/HgXryBrnepfvj90Bvdq+Y70J6o613o4H5Z4Z/MC1tY13Z3EtujzgV9GCZybnmele2nqpFzR2+2Z5TS/2yHR5RvBjdpqx1nVwfpBz04hM4KUb9/YJ+CXQt93bdefQC6vZ9j+k/RM0banFTb97f+EZds4c0rfu/XylzjCau9/PiEfu9efPyHmU272pr+8vvlr/WTkx95lauvT/D2+681/7f6Tvvwz1UN8=
+  </data>
+ </layer>
+ <layer name="front" width="64" height="32">
+  <data encoding="base64" compression="zlib">
+   eJztkdENwjAMRL0BIzRZgaGgY3japGNwQvwENc01LUSIe5LVn/i5PpsJIYQQQgghhBBCCPFZbpPZfRr9F+NI2D2jloEZIH/HHXzrDXsnxlV4A3pQc2A7+ubUQO6O/D01XMydWFfhDfCilsB29M2pgdwd+TvusOli7sS6Cm+ENz6/dE/PnBrI3ZG/p4aLuRPreifHPa/756zxyt9b+TN3Yl1HOXtOJj3MnVjXUb41R7S5XM3PrNH77EX7a/9/3v9XeQADy4tK
+  </data>
+ </layer>
+ <layer name="_cam_borders" width="64" height="32">
+  <data encoding="base64" compression="zlib">
+   eJztz8EJAAAIA7F2/6V9Cm4g5OAGSJPUtm3bPn+In5+fn5+fn5+fn5+fn5+fn9+29wGkNgUf
+  </data>
+ </layer>
+ <objectgroup name="meta">
+  <object id="1" name="config" type="id=0;zoom_allowance=1;follow=horizontal" x="160" y="160" width="656" height="288"/>
+  <object id="89" name="level_art" x="368" y="48" width="96" height="64">
+   <properties>
+    <property name="bg_v" value="graphic=p1_daea_bg_02_flat;add_x=0.38;add_y=0.56;scroll_x=.008"/>
+    <property name="bg_x" value="graphic=p1_the_wall_01;add_x=0;add_y=0.33;add_x=0.5;scroll_x=0.016"/>
+    <property name="bg_z" value="graphic=p1_the_wall_01;add_x=0;add_y=0.42;scroll_x=0.020"/>
+   </properties>
+  </object>
+  <object id="90" name="lighting" type="shader=diffuse;intensity=1.3;gales_light_power=5;no_add_lights" x="496" y="48" width="96" height="64"/>
+  <object id="102" name="GIS_PACK" x="496" y="-48" width="96" height="64">
+   <properties>
+    <property name="1-get_perro" value="FILE_MARK_SI,PERRO_3,true|recycle,perro_real|AT_scale,perro_at,vec3(0.1/0.1/1),duration$0.25|DELAY,0.26|recycle,perro_at|recycle,perro_aonc"/>
+   </properties>
+  </object>
+  <object id="103" name="memory" x="368" y="-48" width="96" height="64">
+   <properties>
+    <property name="_snd_packs" value="p_fallingplatform,p_perro"/>
+    <property name="prefabs" value="p_fallingplatform,p_perro"/>
+   </properties>
+  </object>
+  <object id="117" name="music" x="624" y="48" width="96" height="64">
+   <properties>
+    <property name="1" value="nature_ambience"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup name="solid_collisions">
+  <object id="48" type="profile=GRASS" x="224" y="400">
+   <polygon points="0,0 128,-32 352,-32 416,-16 416,48 0,48"/>
+  </object>
+  <object id="51" type="profile=GRASS" x="-32" y="400" width="256" height="224"/>
+  <object id="104" type="profile=GRASS" x="640" y="384" width="240" height="240"/>
+  <object id="109" x="224" y="480" width="416" height="32"/>
+  <object id="110" x="224" y="448" width="192" height="32"/>
+  <object id="112" x="480" y="448" width="160" height="32"/>
+  <object id="129" x="224" y="576" width="416" height="48"/>
+ </objectgroup>
+ <objectgroup name="objects_perro" visible="0">
+  <properties>
+   <property name="ql" value="SI_FALSE,PERRO_3"/>
+  </properties>
+  <object id="113" name="AT" type="name=perro_at;anim=52;sort=bg_tiles,-1;scale=vec3(-1/1/1)" x="336" y="308" width="16" height="16"/>
+  <object id="114" name="trigger" type="name=perro_trigger;remove;GIS=CONTINUE_IF,OC_ABSENT,hurt_perro|GIS_PACK,1" x="496" y="512" width="16" height="16"/> <!-- altered: cutscene,line$PERRO_GET -->
+  <object id="115" name="puzzle" type="name=perro_real;type=p_perro;instruction=tmx(28/22),tmx(38/22)" x="440" y="456" width="16" height="16"/>
+  <object id="116" name="AONC" type="name=perro_aonc;type=INVISIBLE;face_right;GIS=FILE_MARK_OC,hurt_perro|AT_play,perro_at,42|AT_move,perro_at,name(perro_at)+vec3(-20/20/0),duration$3|uncommon_sfx,p1_perro_hurt|recycle,perro_trigger|recycle,perro_real|common_sfx,21|cpart,POW_BURST,intensity$1,pos$name(perro_aonc)" x="336" y="308" width="16" height="16"/>
+  <object id="119" name="trigger" type="name=trigger1;remove;GIS=CONTINUE_IF,OC_ABSENT,hurt_perro|common_sfx,205|put,perro_aonc,vec3(0/0/0)|AT_move,perro_at,name(perro_at)+vec3(0/-1/0),duration$0.25|DELAY,0.5|put,perro_at,name(spot1)|AT_move,perro_at,name(perro_at)+vec3(0/0.75/0),duration$0.25|DELAY,0.25|put,perro_aonc,name(perro_at)|common_sfx,125|put,trigger2,name(perro_at)" x="336" y="308" width="16" height="16"/>
+  <object id="121" name="trigger" type="name=trigger2;remove;GIS=CONTINUE_IF,OC_ABSENT,hurt_perro|common_sfx,205|put,perro_aonc,vec3(0/0/0)|AT_move,perro_at,name(perro_at)+vec3(0/-1/0),duration$0.25|DELAY,0.5|put,perro_at,name(spot2)|AT_move,perro_at,name(perro_at)+vec3(0/0.75/0),duration$0.25|DELAY,0.25|put,perro_aonc,name(perro_at)|common_sfx,125|put,trigger3,name(perro_at)" x="336" y="512" width="16" height="16"/>
+  <object id="123" name="trigger" type="name=trigger3;remove;GIS=CONTINUE_IF,OC_ABSENT,hurt_perro|common_sfx,205|put,perro_aonc,vec3(0/0/0)|AT_move,perro_at,name(perro_at)+vec3(0/-1/0),duration$0.25|DELAY,0.5|put,perro_at,name(spot3)|AT_move,perro_at,name(perro_at)+vec3(0/0.75/0),duration$0.25|DELAY,0.25|put,perro_aonc,name(perro_at)|common_sfx,125|put,trigger4,name(perro_at)" x="368" y="512" width="16" height="16"/>
+  <object id="124" name="trigger" type="name=trigger4;remove;GIS=CONTINUE_IF,OC_ABSENT,hurt_perro|common_sfx,205|put,perro_aonc,vec3(0/0/0)|AT_move,perro_at,name(perro_at)+vec3(0/-1/0),duration$0.25|DELAY,0.5|put,perro_at,name(spot4)|AT_move,perro_at,name(perro_at)+vec3(0/0.75/0),duration$0.25|DELAY,0.25|put,perro_aonc,name(perro_at)|common_sfx,125|put,trigger5,name(perro_at)" x="400" y="512" width="16" height="16"/>
+  <object id="125" name="trigger" type="name=trigger5;remove;GIS=CONTINUE_IF,OC_ABSENT,hurt_perro|common_sfx,205|put,perro_aonc,vec3(0/0/0)|AT_move,perro_at,name(perro_at)+vec3(0/-1/0),duration$0.25|DELAY,0.5|put,perro_at,name(spot5)|AT_move,perro_at,name(perro_at)+vec3(0/0.75/0),duration$0.25|DELAY,0.25|put,perro_aonc,name(perro_at)|common_sfx,125|put,trigger6,name(perro_at)" x="432" y="512" width="16" height="16"/>
+  <object id="127" name="trigger" type="name=trigger6;remove;GIS=CONTINUE_IF,OC_ABSENT,hurt_perro|common_sfx,205|put,perro_aonc,vec3(0/0/0)|AT_move,perro_at,name(perro_at)+vec3(0/-1/0),duration$0.25|DELAY,0.5|put,perro_at,name(spot6)|AT_move,perro_at,name(perro_at)+vec3(0/0.75/0),duration$0.25|DELAY,0.25|put,perro_aonc,name(perro_at)|common_sfx,125|put,perro_trigger,name(perro_at)" x="464" y="512" width="16" height="16"/>
+  <object id="130" name="AT_1" type="name=spot1;sprite=0;use_all_bright;alpha=0" x="528" y="312" width="16" height="16"/>
+  <object id="132" name="AT_2" type="name=spot2;sprite=0;use_all_bright;alpha=0" x="744" y="341" width="16" height="16"/>
+  <object id="133" name="AT_3" type="name=spot3;sprite=0;use_all_bright;alpha=0" x="568" y="368" width="16" height="16"/>
+  <object id="134" name="AT_4" type="name=spot4;sprite=0;use_all_bright;alpha=0" x="160" y="398" width="16" height="16"/>
+  <object id="135" name="AT_5" type="name=spot5;sprite=0;use_all_bright;alpha=0" x="517" y="322" width="16" height="16"/>
+  <object id="136" name="AT_6" type="name=spot6;sprite=0;use_all_bright;alpha=0" x="400" y="368" width="16" height="16"/>
+ </objectgroup>
+ <objectgroup name="objects" visible="0">
+  <object id="105" name="door" type="profile=TOUCH_TRIGGER;open=p1_world_map_c;id=15" x="48" y="0" width="96" height="448"/>
+  <object id="106" name="end_door" type="id=15;facing=left" x="768" y="352" width="32" height="32"/>
+  <object id="107" name="end_door" type="id=0;facing=left" x="768" y="352" width="32" height="32"/>
+  <object id="108" name="door" type="profile=TOUCH_TRIGGER;open=p1_world_map_c;id=15" x="832" y="0" width="96" height="448"/>
+ </objectgroup>
+ <objectgroup name="objects_lights" visible="0">
+  <object id="91" name="AT" type="sprite=10;sort=fg_tiles,100;color=ffded6;scale=vec3(64/1.5/1);use_all_bright;alpha=0.1" x="0" y="144" width="1024" height="368"/>
+  <object id="137" name="bulb2" type="intensity=5;z=-11;range=13;color=ffa359;diameter=80" x="416" y="256" width="144" height="144">
+   <ellipse/>
+  </object>
+  <object id="138" name="AT" type="sprite=38;sort=fg_tiles,100;scale=vec3(2.5/1/1);color=ffedc1;alpha=0.1" x="320" y="224" width="336" height="208">
+   <ellipse/>
+  </object>
+  <object id="139" name="AT" type="sprite=10;sort=bg_tiles,-100;color=ffded6;scale=vec3(64/3/1);use_all_bright;alpha=0.2" x="0" y="160" width="1024" height="368"/>
+ </objectgroup>
+</map>
