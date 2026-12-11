@@ -24,7 +24,8 @@ internal sealed class StoryManagementPatches
         "p1_panselo_house_02", "p1_panselo_house_02a", "p1_panselo_house_ruth", "p1_panselo_tower_right",
     ];
 
-    private static readonly HashSet<string> StoryFlags = ["BOSS_SLIME_DEFEATED", "BOSS_DRAKE_DEFEATED"];
+    private static readonly HashSet<string> StoryFlags =
+        ["BOSS_SLIME_DEFEATED", "BOSS_DRAKE_DEFEATED", "THOMAS_BEAT_WRECKER"];
 
     private static readonly FieldInfo LevelPathPrefixField =
         AccessTools.Field(typeof(LevelBuildLogic), "_level_path_prefix");
@@ -36,6 +37,7 @@ internal sealed class StoryManagementPatches
 
     private static readonly string[] ChapterTwoEventList = ["BIRDY_CAUGHT", "RETURN_W_LISA", "CH_2_OVER"];
     private static readonly string[] ChapterThreeEventList = ["TOWER_ARC_OVER", "CH_3_OVER"];
+    private static readonly string[] WreckerDefeatEventList = ["THOMAS_MEETING", "THOMAS_NAPPED"];
 
 
     [HarmonyPatch(typeof(PT2), "Initialize")]
@@ -217,6 +219,7 @@ internal sealed class StoryManagementPatches
             return;
 
         string[] storyFlags = [];
+        string message = "Chapter completed and Timewarp unlocked";
 
         switch (args[1])
         {
@@ -231,6 +234,13 @@ internal sealed class StoryManagementPatches
                     .Concat(ChapterOneEventList)
                     .Concat(ChapterTwoEventList)
                     .ToArray();
+                break;
+
+            case "THOMAS_BEAT_WRECKER":
+                storyFlags = storyFlags
+                    .Concat(WreckerDefeatEventList)
+                    .ToArray();
+                message = "Story flags updated";
                 break;
 
             case "BOSS_KATASH_DEFEATED": // Placeholder value
@@ -248,8 +258,7 @@ internal sealed class StoryManagementPatches
         foreach (string storyFlag in storyFlags)
             PT2.GIS_ProcessInstructions("FILE_MARK_SI," + storyFlag + ",true", Vector3.zero);
         PT2.sound_g.PlayGlobalCommonSfx(188, 1f, 1f, 2);
-        PT2.display_messages.DisplayMessage("Chapter completed and Timewarp unlocked",
-            DisplayMessagesLogic.MSG_TYPE.GALE_PLUS_STATUS);
+        PT2.display_messages.DisplayMessage(message, DisplayMessagesLogic.MSG_TYPE.GALE_PLUS_STATUS);
     }
 
     private static void ConstructAndReplaceTimewarpLines()
@@ -258,7 +267,8 @@ internal sealed class StoryManagementPatches
         bool defeatedSandDragon = PT2.save_file.QL_EvaluateExpression("SI_TRUE,BOSS_DRAKE_DEFEATED");
         // bool defeatedKatash = false;
 
-        DB.lines[DB.line_id_map["TIMEWARP_PANSELO"] + 1] = GetPanseloTimeWarpString(defeatedSlargummy, defeatedSandDragon);
+        DB.lines[DB.line_id_map["TIMEWARP_PANSELO"] + 1] = 
+            GetPanseloTimeWarpString(defeatedSlargummy, defeatedSandDragon);
     }
 
     // TODO: Expand with all relevant story flags
