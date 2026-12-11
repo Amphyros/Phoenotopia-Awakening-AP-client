@@ -31,6 +31,14 @@ public class GameplayAdjustmentPatches
     };
 
     private static readonly HashSet<long> DisableDefaultTeleporterUnlockValues = [0, 2, 3];
+    
+    private static readonly string[] NewQlPhrases =
+    [
+        "AP_LOCATION_CHECKED",
+        "AP_LOCATION_NOT_CHECKED",
+        "AP_LOCATION_INCLUDED",
+        "AP_LOCATION_NOT_INCLUDED",
+    ];
 
     [HarmonyPatch(typeof(GaleInteracter), "ReturnToCheckpoint")]
     [HarmonyPrefix] // Patch to detect whether the player respawns in water
@@ -63,7 +71,7 @@ public class GameplayAdjustmentPatches
         List<string> instructionsList = instructions.Split('|').ToList();
 
         if (PhoaAPClient.APConnection.SessionContext.Login.SlotData.TryGetValue("franway_unlock_mode",
-                out var franwayUnlockMode) && 
+                out var franwayUnlockMode) &&
             !DisableDefaultTeleporterUnlockValues.Contains((long)franwayUnlockMode))
         {
             foreach (string instruction in instructionsList)
@@ -76,7 +84,7 @@ public class GameplayAdjustmentPatches
         }
 
         instructionsList.RemoveAll(instruction => instruction.Contains("FRAN_QUEST_WARP_OPEN"));
-    
+
         instructions = string.Join("|", instructionsList.ToArray());
     }
 
@@ -136,11 +144,11 @@ public class GameplayAdjustmentPatches
     }
 
     [HarmonyPatch(typeof(SaveFile), "_Evaluate_QL_BasicPhrase")]
-    [HarmonyPrefix] // Patch to add AP_CHECK_DONE to _Evaluate_QL_BasicPhrase
+    [HarmonyPrefix] // Patch to add AP_LOCATION_CHECKED/INCLUDED to _Evaluate_QL_BasicPhrase
     private static bool EvaluateQLBasicPhraseAPLocationCheckedPrefix(string ql_phrase, ref bool __result,
         SaveFile __instance)
     {
-        if (!ql_phrase.Contains("AP_LOCATION_CHECKED") && !ql_phrase.Contains("AP_LOCATION_NOT_CHECKED")) return true;
+        if (!NewQlPhrases.Any(ql_phrase.Contains)) return true;
 
         string checkIdentifier = ql_phrase.Split(',')[1];
         long archipelagoId = LocationMapping.LocationMap
@@ -149,9 +157,12 @@ public class GameplayAdjustmentPatches
             .Select(check => check.ArchipelagoId)
             .FirstOrDefault();
 
-        __result = archipelagoId != 0 &&
-                   PhoaAPClient.APConnection.ItemHandler.LocalAllLocationsChecked.Contains(archipelagoId);
-        if (ql_phrase.Contains("AP_LOCATION_NOT_CHECKED")) __result = !__result;
+        var locationList = ql_phrase.Contains("CHECKED")
+            ? PhoaAPClient.APConnection.ItemHandler.LocalAllLocationsChecked
+            : PhoaAPClient.APConnection.ItemHandler.LocalAllLocations;
+
+        __result = archipelagoId != 0 && locationList.Contains(archipelagoId);
+        if (ql_phrase.Contains("_NOT_")) __result = !__result;
 
         return false;
     }

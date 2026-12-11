@@ -4484,13 +4484,22 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676449,
                 ObjectIds = ["431"],
+                IsKeyItem = false,
                 GISIdentifier = "REGEN_GEO_1",
                 OverrideType =
                     "type=P1_WOOD_S;ql=SI_FALSE,REGEN_GEO_1;destroyed_GIS=SPAWN_loot,%ItemId%,loot_GIS_MARK_SI$REGEN_GEO_1;use_all_bright",
             },
         },
-        // ["p1_geo_head_office"] = new List<Check> // TODO: implement 7676442 (probably needs custom level)
-        // {
+        ["p1_geo_head_office"] = new List<Check> // TODO: implement 7676442 (probably needs custom level)
+        {
+        //     new Check
+        //     {
+        //         ArchipelagoId = 7676442,
+        //         ObjectIds = [/*"313"*/], // And 305 technically
+        //         IsKeyItem = true,
+        //         GISIdentifier = "GEO_SONG",
+        //         OverrideType = "",
+        //     },
         //     new Check
         //     {
         //         ArchipelagoId = 7676447,
@@ -4536,7 +4545,7 @@ public class LocationMapping
         //         OverrideType =
         //             "name=shelf_npc;profile=!;voice=woman,1;speech=GEO_SHELF;behavior=stand;spacing=left,0.5;floating",
         //     },
-        // },
+        },
         ["p1_ex_geo_07a"] = new List<Check>
         {
             new Check
