@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+using System.Linq;
 using HarmonyLib;
 using PhoA_AP_client.util;
 using UnityEngine;
@@ -7,6 +9,21 @@ namespace PhoA_AP_client.patches;
 [HarmonyPatch]
 public class CutsceneAdjustmentPatches
 {
+    private class APCheckReplacement(int itemId, long apId, bool permaCheckOnExclusion)
+    {
+        public readonly int ItemId = itemId;
+        public readonly long APid = apId;
+        public readonly bool PermaCheckOnExclusion = permaCheckOnExclusion;
+    }
+
+    private static readonly Dictionary<string, APCheckReplacement[]> CheckReplacementsPerLevel = new()
+    {
+        { "p1_duri_forest_06", [new(30, 7676008, true)] },
+        { "p1_museum", [new(25, 7676482, false)] },
+    };
+
+    private static readonly int[] LunarArtifactIds = [88, 92, 99, 100, 144, 145, 155, 156, 157, 158, 159, 160];
+
     // TODO: Edit level files in a way to handle the cutscene without interference of patches
     [HarmonyPatch(typeof(LevelBuildLogic), "_LoadLevel")]
     [HarmonyPostfix] // Patch to manipulate the slingshot cutscene
@@ -34,6 +51,7 @@ public class CutsceneAdjustmentPatches
         PT2.GIS_ProcessInstructions("FILE_MARK_SI,CH2_E1_GOT_BOMB_QUEST,true", Vector3.zero);
         PT2.GIS_ProcessInstructions("FILE_MARK_SI,SAW_TOWER_ILLUSION,true", Vector3.zero);
         PT2.GIS_ProcessInstructions("FILE_MARK_SI,CH_3_LC_BART_DEBRIEF,true", Vector3.zero);
+        PT2.GIS_ProcessInstructions("FILE_MARK_SI,MET_ASTRID,true", Vector3.zero);
 
         if (PhoaAPClient.APConnection.SessionContext.Login.SlotData.TryGetValue("franway_unlock_mode",
                 out var franwayUnlockMode) && (long)franwayUnlockMode == 4)
@@ -48,36 +66,51 @@ public class CutsceneAdjustmentPatches
     }
 
     [HarmonyPatch(typeof(SaveFile), "QL_EvaluateExpression")]
-    [HarmonyPrefix] // Patch to force level state for Anuri temple entrance
+    [HarmonyPrefix] // Patch to alter evaluations depending on inventory state
     private static void QLEvaluateExpressionPrefix(ref string expression)
     {
-        if (LevelBuildLogic.level_name != "p1_duri_forest_06") return;
+        if (!CheckReplacementsPerLevel.TryGetValue(LevelBuildLogic.level_name, out var matchingLevels)) return;
+
         if (!APHelpers.IsConnectedToAP())
-        {
             PhoaAPClient.Logger.LogWarning(
                 "This room was loaded while disconnected from the AP server. Wrong level state might be loaded");
-            return;
+
+        foreach (APCheckReplacement matchingLevel in matchingLevels)
+        {
+            if (!expression.Contains($"_HAVE,int_list({matchingLevel.ItemId})")) continue;
+
+            long targetId = matchingLevel.APid;
+
+            bool locationExcluded =
+                !PhoaAPClient.APConnection.SessionContext.Session.Locations.AllLocations.Contains(targetId);
+            bool locationChecked =
+                PhoaAPClient.APConnection.SessionContext.Session.Locations.AllLocationsChecked.Contains(targetId);
+
+            if (locationExcluded && !matchingLevel.PermaCheckOnExclusion) continue;
+
+            expression = expression
+                .Replace($"ITEM_HAVE,int_list({matchingLevel.ItemId})",
+                    locationChecked || locationExcluded ? "ALWAYS_TRUE" : "ALWAYS_FALSE");
+            expression = expression
+                .Replace($"ITEM_DONT_HAVE,int_list({matchingLevel.ItemId})",
+                    locationChecked || locationExcluded ? "ALWAYS_FALSE" : "ALWAYS_TRUE");
         }
+    }
 
-        const long targetId = 7676008;
-
-        bool checkExcluded =
-            !PhoaAPClient.APConnection.SessionContext.Session.Locations.AllLocations.Contains(targetId);
-        bool alexChecked =
-            PhoaAPClient.APConnection.SessionContext.Session.Locations.AllLocationsChecked.Contains(targetId);
-
-        expression = expression
-            .Replace("ITEM_HAVE,int_list(30)", alexChecked || checkExcluded ? "ALWAYS_TRUE" : "ALWAYS_FALSE");
-        expression = expression
-            .Replace("ITEM_DONT_HAVE,int_list(30)", alexChecked || checkExcluded ? "ALWAYS_FALSE" : "ALWAYS_TRUE");
+    [HarmonyPatch(typeof(SaveFile), "SellToolEquippedItem")]
+    [HarmonyPrefix] // Patch to remove lunar artifact from inventory when selling to Astrid
+    private static void SellToolEquippedItemPrefix(SaveFile __instance)
+    {
+        if (LevelBuildLogic.level_name != "p1_museum") return;
+        if (!LunarArtifactIds.Contains(__instance.tool_hud_ID)) return;
+        PT2.GIS_ProcessInstructions($"ITEM_remove,{__instance.tool_hud_ID},1", Vector3.zero);
     }
 
     [HarmonyPatch(typeof(DirectorLogic), "StartCommand")]
     [HarmonyPrefix] // Patch to remove save message canceling movement
     private static bool StartCommandCancelSaveTextPrefix(int speech_id)
     {
-        if (speech_id == 155) return false;
-        return true;
+        return speech_id != 155;
     }
 
     [HarmonyPatch(typeof(SaveCircleLogic), "InformStringEvent")]

@@ -20,7 +20,9 @@ internal sealed class APReplaceLootPatches
     private static string _spawnLootAPCollectedGis;
     private static readonly List<long> ChecksToHint = [];
     private static readonly List<string> ExtractedPuzzleGisCmds = [];
-    private static readonly string[] LevelsWithItemDisplays = ["p1_atai_shooting_gallery"];
+
+    private static readonly string[] LevelsWithItemDisplays =
+        ["p1_atai_shooting_gallery", "p1_museum", "p1_daea_shooting_gallery"];
 
     [HarmonyPatch(typeof(PT2), "Initialize")]
     [HarmonyPostfix] // Patch to add AP item sprite

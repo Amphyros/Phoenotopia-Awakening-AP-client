@@ -4804,18 +4804,23 @@ public class LocationMapping
                     "name=heart;id=%ItemId%;collected_GIS=FILE_MARK_SI,HEART_FLORET_1,true;ql=SI_FALSE,HEART_FLORET_1&SI_TRUE,FREED_FLORET&OC_ABSENT,freeing_floret",
             },
         },
-        ["p1_museum"] = new List<Check> // TODO: Lunar artifacts aren't removed after selling
+        ["p1_museum"] = new List<Check>
         {
             new Check
             {
                 ArchipelagoId = 7676469,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4551] = [["40 R", "%APPlayer%%APItem%"]],
                     [4552] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4553] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4553] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,145,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_DRAKE",
                 OverrideType =
@@ -4825,12 +4830,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676470,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4565] = [["40 R", "%APPlayer%%APItem%"]],
                     [4566] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4567] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4567] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,144,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_COMPASS",
                 OverrideType =
@@ -4840,12 +4850,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676471,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4577] = [["40 R", "%APPlayer%%APItem%"]],
                     [4578] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4579] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4579] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,157,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_COMB",
                 OverrideType =
@@ -4855,12 +4870,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676472,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4589] = [["40 R", "%APPlayer%%APItem%"]],
                     [4590] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4591] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4591] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,159,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_WATCH",
                 OverrideType =
@@ -4870,12 +4890,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676473,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4603] = [["40 R", "%APPlayer%%APItem%"]],
                     [4604] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4605] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4605] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,92,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_GOBLET",
                 OverrideType =
@@ -4885,12 +4910,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676474,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4618] = [["40 R", "%APPlayer%%APItem%"]],
                     [4619] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4620] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4620] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,99,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_FROG",
                 OverrideType =
@@ -4900,12 +4930,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676475,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4636] = [["40 R", "%APPlayer%%APItem%"]],
                     [4637] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4638] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4638] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,100,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_VASE",
                 OverrideType =
@@ -4915,12 +4950,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676476,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4650] = [["40 R", "%APPlayer%%APItem%"]],
                     [4651] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4652] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4652] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,156,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_TRIDENT",
                 OverrideType =
@@ -4930,12 +4970,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676477,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4666] = [["40 R", "%APPlayer%%APItem%"]],
                     [4667] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4668] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4668] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,155,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_CROWN",
                 OverrideType =
@@ -4945,12 +4990,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676478,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4684] = [["40 R", "%APPlayer%%APItem%"]],
                     [4685] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4686] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4686] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,158,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_MEDAL",
                 OverrideType =
@@ -4960,12 +5010,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676479,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4698] = [["40 R", "%APPlayer%%APItem%"]],
                     [4699] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4700] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4700] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,160,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_KEY",
                 OverrideType =
@@ -4975,12 +5030,17 @@ public class LocationMapping
             {
                 ArchipelagoId = 7676480,
                 ObjectIds = ["109"],
+                IsKeyItem = true,
                 IsNpc = true,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
                     [4712] = [["40 R", "%APPlayer%%APItem%"]],
                     [4713] = [["40 R", "%APPlayer%%APItem%"]],
-                    [4714] = [["your money", "%APPlayer/your %%APItem%"], ["money_adjust,P1_RAI,40|", ""]],
+                    [4714] = 
+                    [
+                        ["your money", "%APPlayer/your %%APItem%"],
+                        ["money_adjust,P1_RAI,40|SELL_equipped_item", "ITEM_remove,88,1"],
+                    ],
                 },
                 GISIdentifier = "MUSEUM_EGG",
                 OverrideType =
@@ -4991,6 +5051,7 @@ public class LocationMapping
                 ArchipelagoId = 7676481,
                 ObjectIds = ["109"],
                 IsKeyItem = true,
+                IsNpc = true,
                 FillWhenExcluded = FillMode.StatusUpgrade,
                 DialogReplacements = new Dictionary<int, List<string[]>>
                 {
@@ -5001,30 +5062,24 @@ public class LocationMapping
                 OverrideType =
                     "name=collector;profile=moon_scholar;voice=woman,0.98;speech=MEET_ASTRID_1;behavior=stand;spacing=left,0.75",
             },
-            // new Check
-            // /* TODO:
-            // 1. 4719 ITEM_DONT_HAVE,int_list(25) causes repeated dialogue on following checks and prevents 7676483
-            // 2. replaced item is not shown properly
-            // 3. item reappears on reentering screen
-            // */
-            // {
-            //     ArchipelagoId = 7676482,
-            //     HintWhenLoaded = true,
-            //     ObjectIds = ["172"],
-            //     IsKeyItem = true,
-            //     FillWhenExcluded = FillMode.Always,
-            //     DialogReplacements = new Dictionary<int, List<string[]>>
-            //     {
-            //         [4484] = [["an <#00ffff>antique cast iron</color>", "%APPlayer/my %antique <#00ffff>%APItem%</color>"]],
-            //         [4488] = [["cast iron", "%APItem%"]],
-            //         [4722] = [["this antique cast iron", "%APPlayer%%APItem%"]],
-            //         [4724] = [["GO,GP6", "GO,%BonusLine%"]],
-            //         [-1] = [["GIS,FILE_MARK_AP,AP_MUSUEM_CAST_IRON,true|ANY_alpha_tween,cast_iron,0,duration$0.25|particle_emitter,highlighter,stop|AT_effect_enable,iron_halo,off|DELAY,0.1|ANY_alpha_tween,iron_halo,0,duration$0.5|recycle,iron_npc"]],
-            //     },
-            //     GISIdentifier = "AP_MUSUEM_CAST_IRON",
-            //     OverrideType =
-            //         "name=cast_iron;loot=%ItemId%;sort=bg_tiles,12;use_all_bright",
-            // },
+            new Check
+            {
+                ArchipelagoId = 7676482,
+                HintWhenLoaded = true,
+                ObjectIds = ["172"],
+                IsKeyItem = true,
+                DialogReplacements = new Dictionary<int, List<string[]>>
+                {
+                    [4484] = [["an <#00ffff>antique cast iron</color>", "<#00ffff>%APPlayer%%APItem%</color>"]],
+                    [4488] = [["cast iron", "%APItem%"]],
+                    [4722] = [["antique cast iron", "%APPlayer%%APItem%"]],
+                    [4724] = [["GO,GP6", "GO,%BonusLine%"]],
+                    [-1] = [["GIS,FILE_MARK_AP,AP_MUSUEM_CAST_IRON,true|ANY_alpha_tween,cast_iron,0,duration$0.25|particle_emitter,highlighter,stop|AT_effect_enable,iron_halo,off|DELAY,0.1|ANY_alpha_tween,iron_halo,0,duration$0.5|recycle,iron_npc"]],
+                },
+                GISIdentifier = "AP_MUSUEM_CAST_IRON",
+                OverrideType =
+                    "name=cast_iron;loot=%ItemId%;sort=bg_tiles,12;use_all_bright",
+            },
             new Check
             {
                 ArchipelagoId = 7676483,
@@ -5436,7 +5491,7 @@ public class LocationMapping
         },
         ["p1_daea_restaurant"] = new List<Check>
         {
-            new Check // TODO: 5129 & 5154 dialogue resets for other items after buying one
+            new Check
             {
                 ArchipelagoId = 7676386,
                 ObjectIds = ["157"],
@@ -5467,7 +5522,7 @@ public class LocationMapping
                 OverrideType =
                     "name=bartender;profile=daea_bartender;voice=man,0.95;speech=LOBSTER_MENU+2;behavior=action_only;face_right;floating;spacing=right,0.2;ql=SI_FALSE,BL_DISCOUNT",
             },
-            new Check // TODO: 5129 & 5154 dialogue resets for other items after buying one
+            new Check
             {
                 ArchipelagoId = 7676387,
                 ObjectIds = ["157"],
@@ -5498,7 +5553,7 @@ public class LocationMapping
                 OverrideType =
                     "name=bartender;profile=daea_bartender;voice=man,0.95;speech=LOBSTER_MENU+2;behavior=action_only;face_right;floating;spacing=right,0.2;ql=SI_FALSE,BL_DISCOUNT",
             },
-            new Check // TODO: 5129 & 5154 dialogue resets for other items after buying one
+            new Check
             {
                 ArchipelagoId = 7676388,
                 ObjectIds = ["157"],
@@ -5529,7 +5584,7 @@ public class LocationMapping
                 OverrideType =
                     "name=bartender;profile=daea_bartender;voice=man,0.95;speech=LOBSTER_MENU+2;behavior=action_only;face_right;floating;spacing=right,0.2;ql=SI_FALSE,BL_DISCOUNT",
             },
-            new Check // TODO: 5130 & 5155 dialogue resets for other items after buying one
+            new Check
             {
                 ArchipelagoId = 7676389,
                 ObjectIds = ["157"],
@@ -5560,7 +5615,7 @@ public class LocationMapping
                 OverrideType =
                     "name=bartender;profile=daea_bartender;voice=man,0.95;speech=LOBSTER_MENU+2;behavior=action_only;face_right;floating;spacing=right,0.2;ql=SI_FALSE,BL_DISCOUNT",
             },
-            new Check // TODO: 5130 & 5155 dialogue resets for other items after buying one
+            new Check
             {
                 ArchipelagoId = 7676390,
                 ObjectIds = ["157"],
@@ -5591,7 +5646,7 @@ public class LocationMapping
                 OverrideType =
                     "name=bartender;profile=daea_bartender;voice=man,0.95;speech=LOBSTER_MENU+2;behavior=action_only;face_right;floating;spacing=right,0.2;ql=SI_FALSE,BL_DISCOUNT",
             },
-            new Check // TODO: 5130 & 5155 dialogue resets for other items after buying one
+            new Check
             {
                 ArchipelagoId = 7676391,
                 ObjectIds = ["157"],
@@ -5790,7 +5845,7 @@ public class LocationMapping
         },
         ["p1_daea_shooting_gallery"] = new List<Check>
         {
-            new Check // TODO: replaced item is not shown properly
+            new Check
             {
                 ArchipelagoId = 7676408,
                 HintWhenLoaded = true,
@@ -5806,7 +5861,7 @@ public class LocationMapping
                 OverrideType =
                     "CustomAnimatedSprite;name=duck;loot=%ItemId%;sort=game_objects,14;color=ffffff",
             },
-            new Check // TODO: replaced item is not shown properly
+            new Check
             {
                 ArchipelagoId = 7676409,
                 HintWhenLoaded = true,
@@ -5823,7 +5878,7 @@ public class LocationMapping
                 OverrideType =
                     "CustomAnimatedSprite;name=heart;loot=%ItemId%;sort=game_objects,14;color=ffffff;ql=SI_FALSE,HEART_DAEA_1",
             },
-            new Check // TODO: replaced item is not shown properly
+            new Check
             {
                 ArchipelagoId = 7676410,
                 HintWhenLoaded = true,
