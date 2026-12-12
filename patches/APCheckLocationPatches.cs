@@ -206,6 +206,13 @@ internal sealed class APCheckLocationPatches
         instructions = string.Join("|", instructionsList.ToArray());
     }
 
+    [HarmonyPatch(typeof(SaveFile), "MarkBool")]
+    [HarmonyPostfix] // Temporary patch to release upon defeated Katash
+    private static void MarkBoolPostfix(int index)
+    {
+        if (index == 507) APHelpers.SendGoalCompletedPacket();
+    }
+
     [HarmonyPatch(typeof(DirectorLogic), "_CloseCurrDialoguer")]
     [HarmonyPostfix] // Patch to apply hints after closing the dialoger
     private static void CloseCurrDialoguerPostfix()
