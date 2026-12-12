@@ -5916,24 +5916,39 @@ public class LocationMapping
         },
         ["p1_daea_tunnel_01"] = new List<Check>
         {
-            // TODO: implement followup check 7676413
-            // new Check
-            // {
-            //     ArchipelagoId = 7676412,
-            //     ObjectIds = ["232"],
-            //     IsKeyItem = true,
-            //     FillWhenExcluded = FillMode.Always,
-            //     IsNpc = true,
-            //     DialogReplacements = new Dictionary<int, List<string[]>>
-            //     {
-            //         [5495] = [["JUMP_TO,MASTER_TERAKA,IF_TRUE|ITEM_DONT_HAVE,int_list(16);", ""]], // TODO: what to do about conditional if player has quest reward?
-            //         [5491] = [["GO,5492", "GO,%BonusLine%"]],
-            //         [-1] = [["GIS,FILE_MARK_AP,AP_DAEA_TERAKA"]],
-            //     },
-            //     GISIdentifier = "AP_DAEA_TERAKA",
-            //     OverrideType =
-            //         "name=teraka;profile=daea_dojo_master;speech=loop,TERAKA_AFTER,TERAKA_AFTER+2;voice=man,0.95;behavior=stand;face_right;use_all_bright;spacing=right,0.6",
-            // },
+            new Check
+            {
+                ArchipelagoId = 7676412,
+                ObjectIds = ["232"],
+                IsKeyItem = true,
+                IsNpc = true,
+                DialogReplacements = new Dictionary<int, List<string[]>>
+                {
+                    [5495] = [["ITEM_DONT_HAVE,int_list(16)", "AP_LOCATION_NOT_CHECKED,AP_DAEA_TERAKA"]],
+                    [5497] = [["ITEM_DONT_HAVE,int_list(16)", "AP_LOCATION_NOT_CHECKED,AP_DAEA_TERAKA"]],
+                    [5491] = [["GO,5492", "GO,%BonusLine%"], [";GIS,ITEM_add,16,1", ""]],
+                    [-1] = [["GIS,FILE_MARK_AP,AP_DAEA_TERAKA"]],
+                },
+                GISIdentifier = "AP_DAEA_TERAKA",
+                OverrideType =
+                    "name=teraka;profile=daea_dojo_master;speech=loop,TERAKA_AFTER,TERAKA_AFTER+2;voice=man,0.95;behavior=stand;face_right;use_all_bright;spacing=right,0.6",
+            },
+            new Check
+            {
+                ArchipelagoId = 7676413,
+                ObjectIds = ["232"],
+                IsKeyItem = true,
+                FillWhenExcluded = FillMode.StatusUpgrade,
+                IsNpc = true,
+                DialogReplacements = new Dictionary<int, List<string[]>>
+                {
+                    [5500] = [["GO,GP1", "GO,%BonusLine%"]],
+                    [-1] = [["GIS,FILE_MARK_SI,MOON_DAEA_TOWN_3,true"]],
+                },
+                GISIdentifier = "MOON_DAEA_TOWN_3",
+                OverrideType =
+                    "name=teraka;profile=daea_dojo_master;speech=loop,TERAKA_AFTER,TERAKA_AFTER+2;voice=man,0.95;behavior=stand;face_right;use_all_bright;spacing=right,0.6",
+            },
             new Check
             {
                 ArchipelagoId = 7676414,

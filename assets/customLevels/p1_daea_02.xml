@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" tiledversion="1.1.5" orientation="orthogonal" renderorder="right-down" width="128" height="64" tilewidth="16" tileheight="16" infinite="0" nextobjectid="277">
+ <tileset firstgid="1" name="tiles" tilewidth="16" tileheight="16" tilecount="16384" columns="128">
+  <image source="../../Textures/tiles.PNG" width="2048" height="2048"/>
+ </tileset>
+ <layer name="back" width="128" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztmNFO2zAUhv1Sk1qalmqlINhG2bQV6NjEzeA1/Cg8ChKs0yZROmlrBdImrnq7V9h/nLhNQ9PUSUpL9H/SLzvNsev4nDjHVooQQgghhBBCCCGEEEIIIYQQQgghhBBCCCGEEEIIIYQQQgghhBBC1o/OxqpHQFbJfeD/XiW7is4NnvE2RrinVz2+NFj/73vZlYVeDWuRZ6SjJe7pzA+aA28wnlaMcE+venyLMCoZaXu9Lv4/qCp1WlaqXVW67ddNKde4pxM7eAJu8Iy3MbpJ4f9/Lxz/f876M0+WL5jfM18adTPenpefWhn81IevHzC2AfqATGmv+2vif4nRB7w/A/gaMuUvzC+UKkY/bcxvcxLJzeatP/MUZlQ20uEYiKON/z/2pdsJYxVuF5yD15tKv4L2oN3N9fDtIoj/Dz0jfSh1PG8H/u+k9H8SfyM51X51st60KtOKrkfR+xbxvY0BKecxgO/vfOlBjv7Pi+j7sWxkjRp6RnoodTzvPeYW0suI6c+Rd7dXzd7nCH6ETJlkK+/8EDEyLJv3P5HWkvM0zKvC/K6Mg5pZ86fWf1vGfaOwL9IuCu8jov7fr2V/hjP0D5kyyXYQ8v9gAf+nydORAzm3WRXi/7fQu2lp/KYPYp4debF2UXgfcZIxp57FuacuofoZyiRb1+9/0RH///R1GageyPg/7EfbJq3/j0r+9/+olO+8jyqqbpVk6/r9Xza9NdgH9D3jfx3I1Puy/qPseRNZ+/Bviyj8X9H1Pw9G3kRJuH7/F+G55v6LMGu/5YrkN5gfmSfj/7zn67w6URKu3/9l017xGdu885+wXIk7B1rG++/Cn9K03qfI72TPLDmyPTfJuk+Onl8+JR82Jvv/u8rj+iBlfH4M7cPvSr7uS6v3/6BmdCE5jtQPK0b2XHZ8HVdKH/ZcN1Am/886v3xKxP92/3/sPa6f5jimTnk9/B/kuVrqw4rR2P/2Oq6UPvr+Wa4Kn+V+x/WPlGcZ0fPLp1wPfm/4zyISn8+o5zqOZez/XLD5rfW/XFvfR+XCLvrZczjLmHd+OWs9uMK8XfvSV76mrrerRmoH2oKakL1uBHX8prcCO7FvONq79r+ofSMYi0v/DYfxp+l/mc8bZ9/I0L9t+w12TcT2FrQDdXF9JbaoX0tblM3Q3K2L/U7gp3UZz3Ozf4m1YBvrQBNqoG4UxJCNrWYg9KtpXzD7mh8HVrCrSxvEybi9tLGxQ/ti2UssjL8jsMX6YWwakht45rcHSH2tqkvaF88esaBtLEiu0JXvhW930bXxVDPfFdWt0r5o9hITsl5seSZHuJR2ofzQ2IvEBu0U7YtlL/Fx5a8NysYG7EweGeST0q5u67Qvlj0hhBBCCCGEEEIIKTb/AYsecy0=
+  </data>
+ </layer>
+ <layer name="back" width="128" height="64">
+  <data encoding="base64" compression="zlib">
+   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
+  </data>
+ </layer>
+ <layer name="back" width="128" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztm11rHDcUhueqvyO9d+6SNM7OOLkqbOyku7UTQ5qYgunHddPSUlrQT9mfkquCQ9fexMkGSuOGGtq7gtteBQo9RxrZ2mNJ8+mdzfI+8KJZjWbmjI6ORtLMJgkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABowu9pMuraBtAdu1mSHGddWwG6gnyvurYBAADAfPl+1WiZuN/TUvb3gxsdGtMRZe/57arRsjBl36daatpb/HENzb0uNTl+TPd7ENC45v0fp00s6g7r+20j9S60gd2GY+87dK8fBUT7Kp+bfc9tsqld82aS+35KemWkpnkbmCxgG9gjG5+m5eZeVGZky8v+onX/Z6ZNLst6QP+Dri1oFzcuuV2Pyc8HAY1r+J9ZFt8ze+T/324kijXP68oxqGWzp6Vkavf/eM2kX9GY7HE+LnPH5+72gNoCST/vmD9WkuTPFbPNz7/BO9aHh/jwmj+/zXH9NyuJ+pr0eGUmvqK86Gkpmc/HPTM69+w57GkpmfK+/64miqT5m/z8D+lEjM/fCv9PMvO8++xyknxO+oL05WXz/KtUASV4WFAfF8VPAf//4vg/FG9V+Ff4v4itVOtc+VC8/nU1+TRP39S10WWSxzf3AVukTSO1ZX6fs+u7K82ud9SR/4sYOvE2rNAGNqiO1o14O5gX4kWqde56oXiN+d9XtzLvNd0b570W+ez/52TzIaUk9dwocfv/b6807w920uRW03O0jfX9MNVSVdtAFWSbkHFW1GZi/t/xzLkfefJ85YrYaSlu61z7IpG+b7sNDFoYB7sxGPO/z9e8trNfQ+NAP9GURfI/z3t9vuf047wNLMK8v6z/fXXL93i3hnjeH/LVUYMx88MF6v953vss16aRom21RW3iXk+nquo5X9JcceqsF7jx36ft20aq7xlb2XxbznJS8vnve7byPe7X0Dji/yZcRJ9Sl32q4x2q2yGPe+heDzn2MzMmv8ftoMb8h3yvqA3MHMffRtn1cN6262+cyn28bddPnXIjmxe7Nvf/g7Wza3Pb47XMN9fP8qZmfVMVpdzn+J4nTVmk/v/uGsU+1dHRqvPcz8yY/CVt+8blkuMseeL+lvGvy9B5+PsojmP9nVReB7vZmfJzne7nNV27Tmfz+Hh3TUfCdTsR/t/uaZ3mvfd+XNuZlva/25/80MLYn7mINlWXA/L/0EhtUkpS/PvX69RHUcxQqtx4srg+3xXjO1/8sx+t346Fv911UlvG2a9sObvPrulY7jvb7P+B02b1uk5P6zSvyP+vMi31CZ3XytJ07s88msPzv+z70AnHv5E6pJSk7O881fFE57tFesJ+4G2ORfLRSOelev+l/Lqj0LVcv50E4lf61rcvVkbHf+rv/x9QSipMi+qsKW33/z/TPY5FDMbeO/rKl2WPjnuaNXvf7ju2iU1lKXMNe3/ztKuKPZJ1is8N0p212fzQ+1Bf+dB3D77vIPp03O212faVz6/1bzl/9tkg22boHmLEvtfw2e1eg211NGOvvb+YXbE+rn+TjietkzZuztihYgrVlWsPI9tD0/8cxN57x96Du8/8fH6t98n5cxVbqN4U1V/0GKpXxeVi72tD72/t+dlWR5XtleOdEMJGFZO10e1vpG/5t2wPZW0paWOpemTcMVs+v9b75Py5qj2x9tz0Gy/G2upoxt5xJF5tjMbqvImNsr+R1/Fdd5m+MWBidcvPjaLnYRFF/aXTHyqpMv1Dm997Sd8um6/rIPu/qhT1l+NIf12mP8N/gAAAAIBuqLo20LW9oF3qrmnUQa73gO6pu6YBAAAAAADAIvE/7EQPTA==
+  </data>
+ </layer>
+ <layer name="back" width="128" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztmN9SEzEUxvdBfAJh8A4L7VZuBS2gY0EZqoMjcIePkGufihm8bSk6Ln+k4IiK41N4zmZj05D916bbFb7fzDdJd9vkS87ZbFLPAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQx+b8DYlI4Wdwu9mseuJ11fNsonvgjvDkkSeWSIukx6RJ+wEAAFfoexmut7C3uVOY+5yNCeVAK9pbL/r0niUt+fTuJVGdr9n247H633I4z9ji5IIexf/rfPE5wLG/IPWozzfkgUtdSXtx2978omD/tD/kfeLQZB1b1vH3RjyfqBzIkneXmrJitsGxb1Xl3vqbxXsvuqePy3ZtvSLLVpQDo64ZV9Oe92M6+7iuatm/W3Y4B/LmXVbM51nFnuH4/5rxvGvS75mwLuJbkjSroQa+18rp3cWa8dYf7ffj4nJu9DZsz5txP3dbNjj+2w88b4e0+yCsx36XCTj2tVAiSGg3jWHWDFNXcp8ytAeXdC3xoDwQhRvJiW39j0PFfk1KuMiBPHsNtXaoPQv/tiz/DTYoFy8qbtt88dBbaJLctjpI1vh3o9gHpGMpEUQ50B0hB4YhT84Wzc8peoeSrqfCuhilrS+zNN+zjoxZWKf16SVJL1/Ru+ssymPKPUE5KMzfBTIPblzXOdHuL/vZ5+H6fqjE75c5/u9o/7pN2iHtpuxl92ge30sJ232K/T7lgPWeC5oU66AyWJ5QqXIgLv/U+p+1n8OU+NN7fEHVd+i52Z1Kbq/M8XdJ3PPnrH0j/n9Ix5V+DmxEUqj/iNT6z9c+3JPSMT8v1+PHsEWxp3Pcwveat5/klXLk330X8f9Y6yvpXiRxkCPfFQeW3+vP/F7CtSI4ofX+lKSXaxRv1hnpnD6fJ5xlondGrtJsg+Iexp+15cfnAJ319tX92/78287XZe5zEn7L1D/TTsnJrB5dna/zsEp9HkmJVUufNu9qvEX45b4OI5mkeS+SuBhn9ej6fJ2FbuTteS2UYI/6ea6redevP6XvN6THVL+jPp9tav8wks1bnPeh+6M2OylqG/3EzVNWj5M6X/P/FkfU32cpQXVxPBfKU+WnWijR0PbxHJOO9Jjo18X6wB7V/JneTO+NHGfNOKKxJapt7NPYo5qnQPoLPQYZPa74/XO1Wa44GFMcHeq3RR6f+aHEKqk5T3s1Ka4LNfcdzUcWv67WM/ao5s/0tur3vdM4BjwWSUfL0WE88nyuVUMJsxxn/Bt1yk/OXSlBdRGQ91Mprgs19436YPyT/Lpcz9ij8md6M703Es6a44Q9qnkaxmOXz9XVUMIsu+N8/utyfVJrV9L639F8p/l1uZ6xR+XBtv7r3jsTir/u0bb+l8FjkUxqPQPlYFLrGQAAAAAAAAAAAADzF61H2k4=
+  </data>
+ </layer>
+ <layer name="back" width="128" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztmltrE0EUxwf0Rb+D1me1ilBra7bVd6VEKhX1RawVvLypWBXhgL7op+i7X6JQLdQ2abzFei/GensTfPFB8D+zmXSbzua6m83G/w/+zOzsXE7OmcyeLFGKEEIIIYQQQgghhBBCCCGEEEIIIYQQQgghhBBCCCGEEEIIIYQQQgjxWRxN2oLmyDVhbzN9G6HkRTsfaQy9R6OOZS8Av8gSlLQdaWKxhr/uDvauL9/F9P0JfjdzEezFyZF2Z2idX8NK/h40CiWNe+T7XqV+7I1v/oXR2nlEre9cNaWR7vTvUoqfQZf6lUAVPntqV2LGNMD5ETUD7Upi7bTlw62AM1bg33NJ2xEG9mdqcu1rOFevQzdiPF+jBrFfddW7iSjygAXsoade+HVU/E4o9tpH9ruCOM62Ok8UeZtlbbdSX30J6i3PW0owD0wL+gxH/GcQf9HXKxE8u9rNcab2KHXRl6Au7VvUODZHc+WjzeSgaUKfAUt18m8XpX1KfYHW9pm6xGJch9ExtrG3+7hX467Rn7PVPG5yv1IXoKn9pi61+t4ZSK8P1/C75yv0rd/UJWl7upnbXrh//gzGv75+luE8Wy057Lg5sLn/xyNKfYJWkP+88SUrvirXUzjfLkJnD2Cv98g51yqlFnPEPwc74zeb80063gFNO+Jv32tt7VOypW99zPY+v9y2Mw4rO0+z70LC8sDJqvhPO34L3UHbLUf7rYD/fwwp9TMgXIurPURSlqm7xup3gLZd8+qQUsVDm22y77XuI/b3oIc7Nt5/UBX/R4E53g5tnq/TPK5x3loQ+6M4D2dxNs7atjnPaMNYHXPdjnJG16v3gGueejypWkfbq68vDSt1GbpSLnFt+lxFiTa53ERpx7rmtOsFP/djb92ODzj7zwybuml/Ur6HUuY9f7zVnFfpZ+oYZ/bA3Pq4yljXmvO+pNyn4pegTdXrNernTtGt73pI75LLKJXPKHEJ9yRp+zRlG52qtnEiYyTumf4ftM+WQxT0WQ5nYx5noUu5iM7IYqa98WUbnQraWMA6z3xJoUN7IGy/dWIfHkM+fjzkPaz22XKIgj7LYvzJjJEUcQ8y5Sryu6wjzw+uGbyfDbFDx2TCq29vLfTcsKdimy6tzS4bw2xrdf0wwvZbo/vw9fD6PdQjRX/mlxmjmnHV/c5kjGQCdUhOoR8U6tvA2A3zxIWe29pkbbQ2NxP/qBnDvM89I9Gx1DG0pW0fS+j/Eo3GtYB7bzNGsgq7i7j3Gv0gKdSxvVA1T1zoua1NRX0WwMfW5jAbO2FbHvOOe0YycVip0750XWx7PqH4NxrXLH6Hvh8yknHUITmBEpJsD7+bj4Ix+OmFZyRFxP6NL10X2z5Ww4exnv914lpgbNsmP1r//M/Tzz1LNz//Sfx08/OfxE+7z3+Sbvj8J4QQQgjpLf4BUDlCjQ==
+  </data>
+ </layer>
+ <layer name="front" width="128" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt2D1OwzAUwHEfpVcoTDTtHRhgYYSBhYkDVD4KR2KAhQlaCXVg4gAIO62LSWPHjp2ElP9PesKFfDz72cSpEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAl/tCxcwRhZBD54dufar6f86ErA3qD2CkLooy5NB5YBhXRRlSt3f7HGnibjZwcujcS1GG1O3qPudD1T/XHHgqypCp17HnZ0ikZ96v2P55I8N455oDF/MykvNx7sMdkZ55v2L7541Mz/UP17tvxDvx07yMg99XnzlNuSxPVEyF/JqK15g+HNP/jK+T7c/l6bZtxsR1XA5qPoVHxLyrPnOajm/bp2P6n6HrbrddY2Ifl+W+0/1cm+x/Z9ZjxrnmzSFzn3zaPHN/ndvTe1WfY1Kdb+befebQlzbP3F/n/vH3av3uf6lyjH3/P8Za+1S/I2n6PBZ6T36p9mQ59uXHzP6OJOTzWOg9+bOqfd2+HD/s70hCPgMAwl0vxMPQOdiuz8qQQ+fRhdVcPKjxnuS8ZpvxUnlMdj/Feh5xr8y5V72pvqy2Id8yz4G/MK9uFkKq8ZYrz74vJk/feOl1bepck0dtu+neTbmnMH25VXmrmOScA13MK72W15HrQR0v9Rxw/T0mT994mXVt17aSx0E75N6+3FPYfXlXeevINQe6mlexY3G+O17PgfOausTkaY41Y2XCPkfXfu2of9t7rzuq/2Zx2BcTm8R77q4t7Ui9pq6lGYu6WrrOsdquPIP6HjJeobXX7HVnr7/wK6QZY/2tdpBH65zHHuofg/rHaaplG9R/PPVvs/6bUP//XX+MB/X/37p4/gMAAADozzf3DX6B
+  </data>
+ </layer>
+ <layer name="_DOOR_NUMS" width="128" height="64" visible="0">
+  <data encoding="base64" compression="zlib">
+   eJzt2UkKwzAMBVAH1OHgHXTsVvsWUndIE7+3NARHQcIfpzUAAAAAAAAAAAAAAAAAAF4VU2unaem3AAD4jLznmrNsw4pVPt8N0MP5pM5aPwxQP/+l+u7S0Xc1r/njfq0992YEmCHkYuhW5/t1xvzEgwxRa2H24OvSvy0GEBu4I8mOc7GeOa687qXEG98u3TcAAAAAAAAAAABs2g1MSAl6
+  </data>
+ </layer>
+ <objectgroup name="meta" visible="0">
+  <object id="1" name="config" type="id=0" x="160" y="416" width="1776" height="400"/>
+  <object id="2" name="music" x="160" y="336" width="64" height="64">
+   <properties>
+    <property name="1" value="ql=OC_EXISTS,run_quest_on;crowd_chatter,vol=0.55,rate=0.5;mood_water_flow1,vol=0.8,rate=0.5;mini_game,vol=0"/>
+    <property name="3" value="ql=SI_FALSE,TROUPE_5;daea,vol=1;crowd_chatter,vol=0.55,rate=0.5;mood_water_flow1,vol=0.8,rate=0.5"/>
+    <property name="5" value="daea,vol=1;crowd_chatter,vol=0.55,rate=0.5;mood_water_flow1,vol=0.8,rate=0.5;music_troupe,vol=0.2"/>
+   </properties>
+  </object>
+  <object id="3" name="level_art" x="240" y="336" width="64" height="64">
+   <properties>
+    <property name="bg_x" value="graphic=p1_daea_bg_02_flat;add_x=0.85;add_y=0.15;scroll_x=.008"/>
+    <property name="bg_y" value="graphic=p1_panselo_bg_clouds;add_x=0;add_y=0.26;scroll_x=.008;auto_scroll_x=-0.012"/>
+    <property name="bg_z" value="graphic=p1_daea_bg_01_flat;add_x=0;add_y=0.14;scroll_x=0.012"/>
+   </properties>
+  </object>
+  <object id="111" name="lighting" type="shader=diffuse;intensity=1.5;gales_light_power=6;no_additional_lights" x="320" y="336" width="64" height="64"/>
+  <object id="127" name="GIS_PACK" x="400" y="336" width="64" height="64">
+   <properties>
+    <property name="0-timers" value="GB_TIMER_SET,24|GB_SCORE_SET,00"/>
+    <property name="1-clean vars" value="SILENCE_ALL_NPCS|VAR_SET,flags_get,0|FILE_ERASE_OC,won_race"/>
+    <property name="2-setup" value="GIS_PACK,1|uncommon_sfx,construction|SPAWN_flag,name(spot1),3,flag1|SPAWN_flag,name(spot2),3,flag2|SPAWN_flag,name(spot3),3,flag3|SPAWN_flag,name(spot4),3,flag4|SPAWN_flag,name(spot5),3,flag5|SPAWN_flag,name(spot6),3,flag6|SPAWN_flag,name(spot7),3,flag7|SPAWN_flag,name(spot8),3,flag8|SPAWN_flag,name(spot9),3,flag9|SPAWN_flag,name(spot10),3,flag10"/>
+    <property name="3-collected flag" value="GB_SCORE_ADD,1|VAR_ADD,flags_get,1|CONTINUE_IF,VAR_CHECK_GT,flags_get,9|FILE_MARK_OC,won_race|cutscene,line$RUNNER_GAME_OVER3"/>
+    <property name="4-race started" value="GB_TIMER_START|music_adjust,mini_game,vol$1,rate$10,restart|uncommon_sfx,whistle|DELAY,24.25|GIS_PACK,5"/>
+    <property name="5-race ended" value="ABORT_IF,OC_PRESENT,won_race|cutscene,line$RUNNER_GAME_OVER3"/>
+    <property name="7-troupe heart" value="ITEM_add,3,1|FILE_MARK_SI,HEART_DAEA_3,true"/>
+    <property name="9-won race" value="FILE_MARK_SI,BO_QUEST_3,true|FILE_MARK_OC,bo_temp|money_adjust,P1_RAI,50"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup name="solid_collisions" visible="0">
+  <object id="4" x="-128" y="752" width="2160" height="144"/>
+  <object id="5" type="profile=WOOD" x="704" y="736">
+   <polyline points="-224,-16 -48,-16 -32,0 0,0 48,-48 432,-48 480,0 512,0"/>
+  </object>
+  <object id="6" type="profile=WET_ROCK" x="736" y="736">
+   <polyline points="0,0 80,0"/>
+  </object>
+  <object id="7" type="profile=WET_ROCK" x="832" y="736">
+   <polyline points="0,0 224,0"/>
+  </object>
+  <object id="8" type="profile=WET_ROCK" x="1072" y="736">
+   <polyline points="0,0 80,0"/>
+  </object>
+  <object id="9" type="profile=WOOD" x="496" y="576" width="64" height="16"/>
+  <object id="10" type="profile=WOOD" x="608" y="624" width="192" height="16"/>
+  <object id="11" type="profile=WOOD" x="560" y="576">
+   <polygon points="0,0 48,48 48,64 0,16"/>
+  </object>
+  <object id="12" type="profile=WOOD" x="960" y="624" width="64" height="16"/>
+  <object id="13" type="profile=WOOD" x="1152" y="592" width="192" height="16"/>
+  <object id="14" type="profile=WOOD" x="64" y="608" width="256" height="16"/>
+  <object id="15" type="profile=WOOD" x="1376" y="624" width="176" height="16"/>
+  <object id="16" type="profile=WOOD" x="1344" y="592">
+   <polyline points="0,0 32,32"/>
+  </object>
+  <object id="17" type="profile=WOOD" x="1584" y="656" width="208" height="16"/>
+  <object id="18" type="profile=WOOD" x="1824" y="656" width="32" height="16"/>
+  <object id="19" type="profile=WOOD" x="1552" y="624">
+   <polyline points="0,0 32,32"/>
+  </object>
+  <object id="20" type="profile=WOOD" x="1792" y="656">
+   <polyline points="0,0 32,0"/>
+  </object>
+  <object id="21" type="profile=WOOD" x="1024" y="624">
+   <polyline points="0,0 32,-32 128,-32"/>
+  </object>
+  <object id="22" type="profile=WOOD" x="1296" y="752">
+   <polyline points="0,0 16,-16 224,-16 240,0"/>
+  </object>
+  <object id="23" type="profile=WOOD" x="720" y="608">
+   <polyline points="24,-24 40,-40 56,-40 72,-24 120,-24"/>
+  </object>
+  <object id="24" type="profile=WOOD" x="832" y="592">
+   <polyline points="8,-8 40,-40 56,-40 88,-8"/>
+  </object>
+  <object id="25" type="profile=WOOD" x="416" y="528">
+   <polyline points="-8,8 40,-40 56,-40 104,8"/>
+  </object>
+  <object id="26" type="profile=WOOD" x="944" y="608">
+   <polyline points="-24,-24 24,-24 40,-40 56,-40 72,-24"/>
+  </object>
+  <object id="27" type="profile=WOOD" x="368" y="640">
+   <polyline points="-24,24 40,-40 56,-40 120,24"/>
+  </object>
+  <object id="28" type="profile=WOOD" x="448" y="544" width="32" height="47"/>
+  <object id="29" type="profile=WOOD" x="304" y="560" width="32" height="48"/>
+  <object id="30" type="profile=WOOD" x="864" y="576" width="32" height="48"/>
+  <object id="31" type="profile=WOOD" x="1616" y="672" width="32" height="48"/>
+  <object id="32" type="profile=WOOD" x="1680" y="672" width="32" height="48"/>
+  <object id="33" type="profile=WOOD" x="1744" y="672" width="32" height="48"/>
+  <object id="34" type="profile=WOOD" x="1616" y="496" width="128" height="16"/>
+  <object id="35" type="profile=WOOD" x="496" y="566" width="6" height="16"/>
+  <object id="36" type="profile=WOOD" x="794" y="614" width="6" height="16"/>
+  <object id="37" type="profile=WOOD" x="960" y="614" width="6" height="16"/>
+  <object id="38" type="profile=WOOD" x="1850" y="646" width="6" height="16"/>
+  <object id="39" type="profile=WOOD" x="1616" y="486" width="6" height="16"/>
+  <object id="40" type="profile=WOOD" x="1738" y="486" width="6" height="16"/>
+  <object id="41" type="profile=WOOD" x="432" y="672" width="48" height="48"/>
+  <object id="42" type="profile=WOOD" x="1072" y="528">
+   <polyline points="-24,24 40,-40 56,-40 120,24"/>
+  </object>
+  <object id="43" type="profile=WOOD" x="1264" y="528">
+   <polyline points="-24,24 40,-40 56,-40 120,24"/>
+  </object>
+  <object id="44" type="profile=WOOD" x="1632" y="432">
+   <polyline points="-24,24 40,-40 56,-40 120,24"/>
+  </object>
+  <object id="45" type="profile=WOOD" x="1248" y="672">
+   <polyline points="-8,8 40,-40 56,-40 104,8"/>
+  </object>
+  <object id="120" x="528" y="480">
+   <polyline points="0,0 -16,0"/>
+  </object>
+  <object id="121" x="1072" y="480">
+   <polyline points="0,0 16,0"/>
+  </object>
+  <object id="122" x="1488" y="480">
+   <polyline points="0,0 16,0"/>
+  </object>
+  <object id="140" x="368" y="576">
+   <polyline points="0,0 -16,0"/>
+  </object>
+  <object id="269" type="profile=WOOD" x="512" y="736">
+   <polyline points="0,0 32,0"/>
+  </object>
+  <object id="270" type="profile=WOOD" x="592" y="736">
+   <polyline points="0,0 32,0"/>
+  </object>
+  <object id="274" type="profile=WOOD" x="560" y="704">
+   <polyline points="0,0 32,0"/>
+  </object>
+ </objectgroup>
+ <objectgroup name="objects" visible="0">
+  <object id="46" name="end_door" type="id=0;facing=left;start_zoom_lvl=1" x="784" y="704" width="32" height="32"/>
+  <object id="47" name="ladder" x="1792" y="656">
+   <polygon points="0,0 0,112 16,112 16,0"/>
+  </object>
+  <object id="48" name="ladder" x="1072" y="596">
+   <polygon points="0,-4 0,96 16,96 16,-4"/>
+  </object>
+  <object id="49" name="end_door" type="id=1;facing=right;start_zoom_lvl=1" x="176" y="720" width="32" height="32"/>
+  <object id="50" name="door" type="profile=TOUCH_TRIGGER;open=P1_daea_01;id=1" x="112" y="624" width="32" height="128"/>
+  <object id="51" name="end_door" type="id=2;facing=right;start_zoom_lvl=1" x="176" y="576" width="32" height="32"/>
+  <object id="52" name="door" type="profile=TOUCH_TRIGGER;open=P1_daea_01;id=2" x="112" y="192" width="32" height="416"/>
+  <object id="53" name="door" type="profile=TOUCH_TRIGGER;open=P1_daea_03;id=3" x="1952" y="160" width="64" height="736"/>
+  <object id="54" name="end_door" type="id=3;facing=left;start_zoom_lvl=1" x="1888" y="720" width="32" height="32"/>
+  <object id="55" name="door" type="profile=CLOTH_BACK;open=P1_daea_restaurant;id=5" x="392" y="720" width="16" height="32"/>
+  <object id="56" name="end_door" type="id=5;facing=keep;start_zoom_lvl=1" x="384" y="720" width="32" height="32"/>
+  <object id="57" name="door" type="profile=NEW_DAEA_BACK;open=P1_daea_restaurant;id=6" x="520" y="688" width="16" height="32"/>
+  <object id="58" name="door" type="profile=NEW_DAEA_BACK;open=P1_daea_restaurant;id=7" x="520" y="544" width="16" height="32"/>
+  <object id="59" name="end_door" type="id=6;facing=right;start_zoom_lvl=1" x="512" y="688" width="32" height="32"/>
+  <object id="60" name="end_door" type="id=7;facing=right;start_zoom_lvl=1" x="512" y="544" width="32" height="32"/>
+  <object id="61" name="end_door" type="id=8;facing=left;start_zoom_lvl=1" x="752" y="592" width="32" height="32"/>
+  <object id="62" name="door" type="profile=NEW_DAEA_BACK;open=P1_daea_library;id=8" x="760" y="592" width="16" height="32"/>
+  <object id="63" name="door" type="profile=NONE_BACK;open=P1_daea_library;id=9" x="872" y="656" width="16" height="32"/>
+  <object id="64" name="door" type="profile=NEW_DAEA_BACK;open=p1_daea_library;id=10" x="984" y="592" width="16" height="32"/>
+  <object id="65" name="end_door" type="id=10;facing=right;start_zoom_lvl=1" x="976" y="592" width="32" height="32"/>
+  <object id="66" name="end_door" type="id=9;facing=keep;start_zoom_lvl=1" x="864" y="656" width="32" height="32"/>
+  <object id="67" name="door" type="profile=NONE_BACK;open=P1_daea_inn;id=11" x="1112" y="656" width="16" height="32"/>
+  <object id="68" name="end_door" type="id=11;facing=keep;start_zoom_lvl=1" x="1104" y="656" width="32" height="32"/>
+  <object id="69" name="door" type="profile=NEW_DAEA_BACK;open=P1_daea_inn;id=12" x="1304" y="560" width="16" height="32"/>
+  <object id="70" name="end_door" type="id=12;facing=right;start_zoom_lvl=1" x="1296" y="560" width="32" height="32"/>
+  <object id="71" name="end_door" type="id=14;facing=right;start_zoom_lvl=1" x="1440" y="704" width="32" height="32"/>
+  <object id="72" name="door" type="profile=NEW_DAEA_BACK;open=P1_daea_grocer;id=14" x="1448" y="704" width="16" height="32"/>
+  <object id="73" name="end_door" type="id=16;facing=left;start_zoom_lvl=1" x="1680" y="464" width="32" height="32"/>
+  <object id="74" name="door" type="profile=NEW_DAEA_BACK;open=P1_daea_guard_station;id=16" x="1688" y="464" width="16" height="32"/>
+  <object id="75" name="door" type="profile=NEW_DAEA_BACK;open=P1_daea_guard_station;id=17" x="1640" y="624" width="16" height="32"/>
+  <object id="76" name="door" type="profile=CLOTH_BACK;open=P1_daea_guard_station;id=15" x="1656" y="720" width="16" height="32"/>
+  <object id="77" name="end_door" type="id=17;facing=keep;start_zoom_lvl=1" x="1632" y="624" width="32" height="32"/>
+  <object id="78" name="end_door" type="id=15;facing=keep;start_zoom_lvl=1" x="1648" y="720" width="32" height="32"/>
+  <object id="86" name="end_door" type="id=4;facing=left;start_zoom_lvl=1" x="272" y="576" width="32" height="32"/>
+  <object id="87" name="door" type="profile=NEW_DAEA_BACK;open=p1_daea_storage;id=4" x="280" y="576" width="16" height="32"/>
+  <object id="88" name="door" type="profile=NEW_DAEA_BACK;open=p1_daea_shooting_gallery;id=13" x="1448" y="592" width="16" height="32"/>
+  <object id="89" name="end_door" type="id=13;facing=left;start_zoom_lvl=1" x="1440" y="592" width="32" height="32"/>
+  <object id="90" name="door" type="profile=NONE_BACK;open=P1_daea_02_alley_i;id=18" x="1024" y="656" width="16" height="32"/>
+  <object id="91" name="end_door" type="id=18;facing=left;start_zoom_lvl=1" x="1008" y="656" width="48" height="32"/>
+  <object id="247" name="L" type="type=P1_CRATE_FOOD;destroyed_GIS=SPAWN_loot,65,amt$1,loot_GIS_MARK_SI$REGEN_DAEA_6;ql=SI_FALSE,REGEN_DAEA_6" x="1721" y="480" width="16" height="16"/>
+ </objectgroup>
+ <objectgroup name="objects_NPC" visible="0">
+  <object id="92" name="npc" type="profile=painter;voice=man,1;speech=DAEA_PTR_1,DAEA_PTR_1+2;behavior=action_only;face_right" x="1792" y="624" width="32" height="32"/>
+  <object id="123" name="npc" type="profile=daea_rich_woman;voice=woman,1;speech=D_MUSEUM_STANS,D_MUSEUM_STANS+2;behavior=stand" x="597" y="688" width="16" height="32"/>
+  <object id="124" name="end_door" type="id=1232;facing=left" x="272" y="720" width="32" height="32"/>
+  <object id="125" name="npc" type="name=runner;profile=jogger;speech=RUNNER_RACE_3;behavior=stand;face_right;spacing=right,0.5;ql=SI_TRUE,BO_QUEST_2&amp;SI_FALSE,BO_QUEST_3;long_talker" x="232" y="720" width="32" height="32"/>
+  <object id="138" name="bulb" type="intensity=3;range=3;z=-2;follow_target=runner;ql=SI_FALSE,BO_QUEST_3" x="216" y="704" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="139" name="AT" type="sprite=38;sort=bg_tiles,30;scale=vec3(0.4/0.3/1);color=241021;alpha=0.25;use_all_bright" x="208" y="704" width="80" height="64">
+   <ellipse/>
+  </object>
+  <object id="145" name="npc" type="name=bullied_kid;profile=daea_boy;voice=man,1.05;speech=MOVED_RACER3;behavior=path,13,20;spacing=auto,0.25;ql=SI_FALSE,REFERRAL_QUEST_2" x="320" y="720" width="16" height="32"/> <!-- Removed "SI_TRUE,BO_QUEST_3&amp;" to streamline Teraka referral quest -->
+  <object id="158" name="npc" type="name=right_npc;profile=panselo_woman;voice=woman,1.02;speech=D_FILLER3;spacing=right,0.4" x="1390" y="704" width="16" height="32"/>
+  <object id="159" name="npc" type="name=left_npc;profile=atai_man;voice=man,1;face_right;speech=D_FILLER3;spacing=left,0.4" x="1362.5" y="704" width="16" height="32"/>
+  <object id="170" name="npc" type="profile=daea_rich_man;voice=man,1;speech=FRAN_FAN2,FRAN_FAN2+1;behavior=stand" x="640" y="592" width="16" height="32"/>
+  <object id="240" name="npc" type="profile=!;floating;spacing=stand;speech=FOUNT_WISH+1;shiny;floating;ql=SI_TRUE,KINGS_MOUTH_0&amp;SI_FALSE,OXY_DAEA_3" x="736" y="720" width="17" height="16"/>
+  <object id="241" name="npc" type="profile=!;floating;spacing=stand;speech=FOUNT_WISH+1;shiny;floating;ql=SI_TRUE,KINGS_MOUTH_0&amp;SI_FALSE,OXY_DAEA_3" x="832" y="720" width="17" height="16"/>
+  <object id="242" name="npc" type="profile=!;floating;spacing=stand;speech=FOUNT_WISH;shiny;floating;ql=SI_TRUE,KINGS_MOUTH_0&amp;SI_FALSE,OXY_DAEA_3&amp;SI_FALSE,TROUPE_5" x="1040" y="720" width="17" height="16"/>
+  <object id="243" name="npc" type="profile=!;floating;spacing=stand;speech=FOUNT_WISH;shiny;floating;ql=SI_TRUE,KINGS_MOUTH_0&amp;SI_FALSE,OXY_DAEA_3" x="1136" y="720" width="17" height="16"/>
+  <object id="244" name="npc" type="profile=daea_teen_girl;voice=woman,1.02;speech=D_WALL_STANS,D_WALL_STANS+2;behavior=path,79,68" x="1184" y="560" width="16" height="32"/>
+  <object id="245" name="npc" type="profile=atai_soldierm;voice=man,1.02;speech=D_WALL_STANS+3,D_WALL_STANS+5;behavior=path,100,110" x="1760" y="624" width="16" height="32"/>
+  <object id="248" name="npc" type="profile=panselo_man;voice=man,1;speech=D_COSETTE_STANS,D_COSETTE_STANS+2;floating;face_right;spacing=left,0.4;use_all_bright" x="781" y="592" width="16" height="32"/>
+  <object id="268" name="npc" type="profile=!;floating;spacing=stand;speech=FOUNT_WISH;shiny;floating;ql=SI_TRUE,KINGS_MOUTH_0&amp;SI_FALSE,OXY_DAEA_3&amp;SI_TRUE,TROUPE_5" x="1010" y="720" width="17" height="16"/>
+  <object id="271" name="npc" type="profile=atai_teen_boy;voice=man,1;behavior=path,40,31;sort=fg_tiles,-1;use_all_bright;speech=D_FOOD_STAN,D_FOOD_STAN+2" x="496" y="720" width="16" height="32"/>
+  <object id="275" name="npc" type="profile=bandit_teen_girl;voice=woman,1.05;speech=D_FORTUNE_STAN,D_FORTUNE_STAN+2;use_all_bright" x="1512" y="592" width="16" height="32"/>
+  <object id="276" name="npc" type="profile=panselo_teen_girl;voice=woman,1.05;speech=D_FILLERS+9,D_FILLERS+11;floating;spacing=right,0.4" x="1623" y="464" width="16" height="32"/>
+ </objectgroup>
+ <objectgroup name="objects_troupe4" visible="0">
+  <properties>
+   <property name="ql" value="SI_TRUE,TROUPE_3&amp;SI_FALSE,TROUPE_5"/>
+  </properties>
+  <object id="205" name="npc" type="name=forte;profile=horn;voice=man,1;speech=FORTE_HARMO_4;face_right;spacing=left,0.25" x="981" y="704" width="16" height="32"/>
+  <object id="206" name="npc" type="name=harmony;profile=drum;voice=woman,1;speech=FORTE_HARMO_4;spacing=right,0.25" x="1013" y="704" width="16" height="32"/>
+ </objectgroup>
+ <objectgroup name="objects_npcs_b4_troupe_fin" visible="0">
+  <properties>
+   <property name="ql" value="SI_FALSE,TROUPE_5"/>
+  </properties>
+  <object id="255" name="npc" type="profile=atai_boy;voice=man,1.15;speech=FOUNTAIN_STANS,FOUNTAIN_STANS+1;behavior=path,53,59" x="848" y="704" width="16" height="32"/>
+  <object id="256" name="npc" type="profile=panselo_girl;voice=woman,1.15;speech=FOUNTAIN_STANS+6,FOUNTAIN_STANS+8;behavior=jumping" x="776" y="704" width="16" height="32"/>
+  <object id="273" name="npc" type="profile=daea_soldierm;voice=man,1.05;behavior=path,48,61;use_all_bright;speech=FOUNTAIN_STANS+2,FOUNTAIN_STANS+4" x="768" y="655" width="16" height="32"/>
+ </objectgroup>
+ <objectgroup name="objects_troupe_fin" visible="0">
+  <properties>
+   <property name="ql" value="SI_TRUE,TROUPE_5"/>
+  </properties>
+  <object id="197" name="trigger" type="ql=OC_ABSENT,run_quest_on;GIS=music_adjust,music_troupe,vol$1|music_adjust,daea,vol$0.25" x="800" y="672" width="288" height="96"/>
+  <object id="198" name="trigger" type="ql=OC_ABSENT,run_quest_on;GIS=music_adjust,music_troupe,vol$0.5|music_adjust,daea,vol$0.5" x="768" y="768">
+   <polygon points="-32,0 -32,-144 384,-144 384,16 400,16 400,-160 -48,-160 -48,0"/>
+  </object>
+  <object id="199" name="trigger" type="ql=OC_ABSENT,run_quest_on;GIS=music_adjust,music_troupe,vol$0.25|music_adjust,daea,vol$0.8" x="736" y="768">
+   <polygon points="-48,0 -48,-192 464,-192 464,16 480,16 480,-208 -64,-208 -64,0"/>
+  </object>
+  <object id="200" name="trigger" type="ql=OC_ABSENT,run_quest_on;GIS=music_adjust,music_troupe,vol$1|music_adjust,daea,vol$0.2" x="816" y="704" width="256" height="48"/>
+  <object id="201" name="trigger" type="ql=OC_ABSENT,run_quest_on;GIS=music_adjust,music_troupe,vol$0.1|music_adjust,daea,vol$1" x="688" y="768">
+   <polygon points="-48,0 -48,-240 560,-240 560,16 576,16 576,-272 -64,-272 -64,0"/>
+  </object>
+  <object id="222" name="trigger" type="remove;GIS=FILE_ERASE_OC,melody6|FILE_ERASE_OC,alto6|FILE_ERASE_OC,fort_harm6" x="768" y="416" width="352" height="432"/>
+  <object id="227" name="npc" type="profile=panselo_boy;voice=man,1.15;speech=TROUPE_AUD+13,TROUPE_AUD+14;behavior=jumping,1,1,5;face_right;sort=fg_tiles,-1" x="768" y="721" width="16" height="32"/>
+  <object id="228" name="npc" type="profile=atai_girl;voice=woman,1.2;speech=TROUPE_AUD,TROUPE_AUD+1;behavior=jumping;face_right" x="800" y="705" width="16" height="32"/>
+  <object id="229" name="npc" type="profile=daea_girl;voice=woman,1.2;speech=TROUPE_AUD+7,TROUPE_AUD+8;behavior=jumping,0.4,0.75,4;use_all_bright;sort=bg_tiles,50" x="984" y="657" width="16" height="32"/>
+  <object id="230" name="npc" type="profile=daea_soldierm;voice=man,1;speech=TROUPE_AUD+4,TROUPE_AUD+6;behavior=stand;sort=fg_tiles,-1" x="1034" y="721" width="16" height="32"/>
+  <object id="231" name="npc" type="profile=atai_woman;voice=woman,1;speech=TROUPE_AUD+17,TROUPE_AUD+18;behavior=stand" x="1072" y="705" width="16" height="32"/>
+  <object id="232" name="npc" type="profile=daea_boy;voice=man,1.2;speech=TROUPE_AUD+2,TROUPE_AUD+3;behavior=jumping,0.75,0.5,4;sort=fg_tiles,-1;face_right" x="856" y="721" width="16" height="32"/>
+  <object id="233" name="npc" type="profile=daea_woman;voice=woman,1;speech=TROUPE_AUD+9,TROUPE_AUD+10;behavior=stand;sort=fg_tiles,-1;face_right" x="832" y="721" width="16" height="32"/>
+  <object id="234" name="npc" type="profile=atai_teen_girl;voice=woman,1.05;speech=TROUPE_AUD+15,TROUPE_AUD+16;behavior=stand;sort=fg_tiles,-1" x="1104" y="721" width="16" height="32"/>
+  <object id="235" name="npc" type="profile=panselo_teen_boy;voice=man,1.03;speech=TROUPE_AUD+11,TROUPE_AUD+12;behavior=stand;face_right" x="832" y="656" width="16" height="32"/>
+  <object id="236" name="npc" type="name=alto;profile=accordion;voice=man,1;speech=ALTO_6;behavior=action_only;face_right" x="900" y="705" width="16" height="32"/>
+  <object id="237" name="npc" type="name=melody;profile=dancer;voice=woman,1.03;speech=MELODY_6;behavior=action_only;face_right" x="928" y="705" width="16" height="32"/>
+  <object id="238" name="npc" type="name=forte;profile=horn;voice=man,1;speech=FORTE_HARMO_6;behavior=action_only;face_right" x="984" y="705" width="16" height="32"/>
+  <object id="239" name="npc" type="name=harmony;profile=drum;voice=woman,1;speech=FORTE_HARMO_6;behavior=action_only" x="960" y="705" width="16" height="32"/>
+ </objectgroup>
+ <objectgroup name="objects_run_challenge" visible="0">
+  <properties>
+   <property name="ql" value="SI_FALSE,BO_QUEST_3"/>
+  </properties>
+  <object id="128" name="AT" type="sprite=0;use_all_bright;alpha=0;name=spot1" x="672" y="532" width="16" height="32"/>
+  <object id="129" name="AT" type="sprite=0;use_all_bright;alpha=0;name=spot2" x="1112" y="456" width="16" height="32"/>
+  <object id="130" name="AT" type="sprite=0;use_all_bright;alpha=0;name=spot3" x="564" y="672" width="16" height="32"/>
+  <object id="131" name="AT" type="sprite=0;use_all_bright;alpha=0;name=spot4" x="800" y="656" width="32" height="32"/>
+  <object id="132" name="AT" type="sprite=0;use_all_bright;alpha=0;name=spot5" x="1392" y="592" width="16" height="32"/>
+  <object id="133" name="AT" type="sprite=0;use_all_bright;alpha=0;name=spot6" x="872" y="520" width="16" height="32"/>
+  <object id="134" name="AT" type="sprite=0;use_all_bright;alpha=0;name=spot7" x="1416" y="704" width="16" height="32"/>
+  <object id="135" name="AT" type="sprite=0;use_all_bright;alpha=0;name=spot8" x="1600" y="624" width="16" height="32"/>
+  <object id="136" name="AT" type="sprite=0;use_all_bright;alpha=0;name=spot9" x="1192" y="659" width="16" height="32"/>
+  <object id="137" name="AT" type="sprite=0;use_all_bright;alpha=0;name=spot10" x="456" y="512" width="16" height="32"/>
+ </objectgroup>
+ <objectgroup name="animated" visible="0">
+  <object id="79" name="AT" type="anim=0;scale=adapt;sort=bg_tiles,7;color=000000;alpha=0.25" x="1184" y="688" width="64" height="64"/>
+  <object id="80" name="AT" type="sprite=35;sort=fg_tiles,40;alpha=1;scale=vec3(128/0.9/1)" x="0" y="576" width="2048" height="128"/>
+  <object id="81" name="AT" type="anim=35;sort=bg_tiles,30" x="912" y="720" width="64" height="32"/>
+  <object id="82" name="AT" type="anim=34;sort=bg_tiles,30" x="752" y="720" width="48" height="32"/>
+  <object id="83" name="AT" type="anim=34;sort=bg_tiles,30;scale=vec3(-1/1/1)" x="1088" y="720" width="48" height="32"/>
+  <object id="84" name="AT" type="anim=32;sort=bg_tiles,30" x="848" y="720" width="48" height="32"/>
+  <object id="85" name="AT" type="anim=33;sort=bg_tiles,30" x="992" y="720" width="48" height="32"/>
+  <object id="110" name="AT" type="sprite=38;sort=fg_tiles,-5;scale=vec3(0.4/0.4/1);color=44212b;alpha=0.5" x="960" y="592" width="144" height="160">
+   <ellipse/>
+  </object>
+  <object id="115" name="AT" type="sprite=38;sort=fg_tiles,100;scale=vec3(1.7/0.5/1);color=ffedc1;alpha=0.3;use_all_bright" x="832" y="688" width="240" height="128">
+   <ellipse/>
+  </object>
+ </objectgroup>
+ <objectgroup name="objects_lights" visible="0">
+  <object id="94" name="bulb" type="intensity=3;color=ffa359;range=4;z=-2" x="368" y="704" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="95" name="bulb" type="intensity=3;color=ffa359;range=4;z=-2" x="256" y="560" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="96" name="bulb" type="intensity=3;color=ffa359;range=4;z=-2" x="496" y="528" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="97" name="bulb" type="intensity=3;color=ffa359;range=4;z=-2" x="736" y="576" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="98" name="bulb" type="intensity=3;color=ffa359;range=4;z=-2" x="848" y="640" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="99" name="bulb" type="intensity=3;color=ffa359;range=4;z=-2" x="960" y="576" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="100" name="bulb" type="intensity=3;color=ffa359;range=5;z=-2" x="1088" y="640" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="101" name="bulb" type="intensity=3;color=ffa359;range=4;z=-2" x="1280" y="544" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="102" name="bulb" type="intensity=3;color=ffa359;range=4;z=-2" x="1424" y="576" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="103" name="bulb" type="intensity=3;color=ffa359;range=4;z=-2" x="1664" y="448" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="104" name="bulb" type="intensity=3;color=ffa359;range=5;z=-2" x="1424" y="688" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="105" name="bulb" type="intensity=3;color=ffa359;range=5;z=-2" x="1632" y="704" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="106" name="bulb" type="intensity=3;color=ffa359;range=4;z=-2" x="1616" y="608" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="108" name="bulb2" type="intensity=6;z=-8;range=10;color=ffa359;diameter=50" x="1072" y="544" width="96" height="64">
+   <ellipse/>
+  </object>
+  <object id="109" name="bulb" type="intensity=3;color=ffa359;range=5;z=-2" x="496" y="672" width="64" height="64">
+   <ellipse/>
+  </object>
+  <object id="116" name="bulb2" type="intensity=4;z=-8;range=10;color=ffd5ad;diameter=80" x="896" y="688" width="112" height="80">
+   <ellipse/>
+  </object>
+  <object id="118" name="bulb" type="intensity=2;color=ff9311;range=4;z=-1" x="992" y="640" width="48" height="48">
+   <ellipse/>
+  </object>
+ </objectgroup>
+</map>

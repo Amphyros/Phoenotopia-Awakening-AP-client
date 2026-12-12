@@ -46,6 +46,7 @@ internal static class APScriptAdditions
         [
             "GO,3359;GROUND_NPC,gale;ANIMATE,gale,fall=presenting;GIS,haze_screen,color$00ffff,alpha$0.5,transition$1,hold_time$4"
         ],
+        ["5491"] = ["GO,5492;GIS,ITEM_add,16,1"],
         ["5492"] =
         [
             "GO,5493;GROUND_NPC,gale;ANIMATE,gale,fall=presenting;GIS,haze_screen,color$00ffff,alpha$0.5,transition$1,hold_time$4"
