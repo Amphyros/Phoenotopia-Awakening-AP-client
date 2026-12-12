@@ -1956,11 +1956,17 @@ public class LocationMapping
             new Check
             {
                 ArchipelagoId = 7676228,
-                ObjectIds = ["9-won race"],
+                ObjectIds = ["45"],
                 IsKeyItem = true,
+                IsNpc = true,
+                DialogReplacements = new Dictionary<int, List<string[]>>
+                {
+                    [9247] = [["GO,GP9", "GO,%BonusLine%"]],
+                    [-1] = [["GIS,FILE_MARK_SI,BO_QUEST_1,true|FILE_MARK_OC,bo_temp"]],
+                },
                 GISIdentifier = "BO_QUEST_1",
                 OverrideType =
-                    "FILE_MARK_SI,BO_QUEST_1,true|FILE_MARK_OC,bo_temp",
+                    "name=runner;profile=jogger;speech=RUNNER_RACE_1;behavior=stand;face_right;spacing=right,0.5;ql=SI_FALSE,BO_QUEST_1;long_talker",
             },
         },
         ["p1_atai_shop"] = new List<Check>
@@ -4101,14 +4107,20 @@ public class LocationMapping
                 OverrideType =
                     "id=%ItemId%;collected_GIS=FILE_MARK_POC,mkelp_06b;ql=POC_ABSENT,mkelp_06b",
             },
-            new Check // TODO: modify so Bo is always there?
+            new Check
             {
                 ArchipelagoId = 7676364,
-                ObjectIds = ["09-won race"],
+                ObjectIds = ["150"],
                 IsKeyItem = true,
+                IsNpc = true,
+                DialogReplacements = new Dictionary<int, List<string[]>>
+                {
+                    [9272] = [["GO,GP9", "GO,%BonusLine%"]],
+                    [-1] = [["GIS,FILE_MARK_SI,BO_QUEST_2,true|FILE_MARK_OC,bo_temp"]],
+                },
                 GISIdentifier = "BO_QUEST_2",
                 OverrideType =
-                    "FILE_MARK_SI,BO_QUEST_2,true|FILE_MARK_OC,bo_temp",
+                    "name=runner;profile=jogger;speech=RUNNER_RACE_2;behavior=stand;face_right;spacing=right,0.5;ql=SI_FALSE,BO_QUEST_2;long_talker",
             },
             new Check
             {
@@ -5078,7 +5090,7 @@ public class LocationMapping
                 },
                 GISIdentifier = "AP_MUSUEM_CAST_IRON",
                 OverrideType =
-                    "name=cast_iron;loot=%ItemId%;sort=bg_tiles,12;use_all_bright",
+                    "CustomAnimatedSprite;name=cast_iron;loot=%ItemId%;sort=bg_tiles,12;use_all_bright",
             },
             new Check
             {
@@ -5446,14 +5458,20 @@ public class LocationMapping
         },
         ["p1_daea_02"] = new List<Check>
         {
-            new Check // TODO: modify so Bo is always there?
+            new Check
             {
                 ArchipelagoId = 7676385,
-                ObjectIds = ["9-won race"],
+                ObjectIds = ["125"],
                 IsKeyItem = true,
+                IsNpc = true,
+                DialogReplacements = new Dictionary<int, List<string[]>>
+                {
+                    [9297] = [["GO,GP9", "GO,%BonusLine%"]],
+                    [-1] = [["GIS,FILE_MARK_SI,BO_QUEST_3,true|FILE_MARK_OC,bo_temp"]],
+                },
                 GISIdentifier = "BO_QUEST_3",
                 OverrideType =
-                    "FILE_MARK_SI,BO_QUEST_3,true|FILE_MARK_OC,bo_temp",
+                    "name=runner;profile=jogger;speech=RUNNER_RACE_3;behavior=stand;face_right;spacing=right,0.5;ql=SI_FALSE,BO_QUEST_3;long_talker",
             },
             new Check
             {
